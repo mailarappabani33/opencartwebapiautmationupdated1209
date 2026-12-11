@@ -18,7 +18,7 @@ test (`to verify the search results count - ${row.searchKey} - ${row.productName
     await homePage.doSearch(row.searchKey);
     let actualresultcount = await SearchResultsPage.getProdyctSearchResultCount();
     console.log('search result count is', actualresultcount);
-    expect (actualresultcount).toBe(row.resultCount);
+    expect (actualresultcount).toBe(Number(row.resultCount));
 })}
 
 

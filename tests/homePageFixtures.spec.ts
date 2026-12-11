@@ -2,8 +2,8 @@ import {test, expect} from '../src/pages/fixtures/pageFixtures'
 
 
 test.beforeEach(async({loginPage, page})=>{
-    loginPage.goToLoginPage();
-    loginPage.doLogin(process.env.USERNAME1, process.env.PASSWORD);
+    await loginPage.goToLoginPage();
+    await loginPage.doLogin(process.env.USERNAME1, process.env.PASSWORD);
      await page.waitForURL('https://naveenautomationlabs.com/opencart/index.php?route=account/account');
   
 

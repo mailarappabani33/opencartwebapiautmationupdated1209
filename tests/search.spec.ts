@@ -10,7 +10,7 @@ test.beforeEach(async({loginPage, page})=>{
 
 })
 
-let productData = CsvHelper.readCsv('src/data/produc.csv');
+let productData = CsvHelper.readCsv('src/data/product.csv');
 for (let row of productData){
 
 

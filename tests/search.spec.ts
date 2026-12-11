@@ -4,7 +4,7 @@ import { CsvHelper } from '../src/pages/fixtures/utils/CsvHelper';
 
 test.beforeEach(async({loginPage, page})=>{
     loginPage.goToLoginPage();
-    loginPage.doLogin(process.env.USERNAME1, process.env.PASSWORD);
+    loginPage.doLogin(process.env.USERNAME, process.env.PASSWORD);
      await page.waitForURL('https://naveenautomationlabs.com/opencart/index.php?route=account/account');
   
 

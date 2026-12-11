@@ -5,10 +5,18 @@ import dotenv from 'dotenv';
 //npm install dotenv
 //ENV=qa npx playwright test
 
+// const ENV = process.env.ENV || 'qa';
+
+// dotenv.config({
+//     path: `config/.env.${ENV}`
+// });
+
+
 const ENV = process.env.ENV || 'qa';
 
 dotenv.config({
-    path: `config/.env.${ENV}`
+    path: `config/.env.${ENV}`,
+    override: true,
 });
 
 

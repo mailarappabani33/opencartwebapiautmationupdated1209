@@ -28,9 +28,9 @@ let testData = CsvHelper.readCsv('src/data/logindata.csv');
 
 for (let row of testData) {
 
-    test(`login to app with invalid credentials - ${row.username1} - ${row.password}`, async ({ loginPage }) => {
+    test(`login to app with invalid credentials - ${row.username} - ${row.password}`, async ({ loginPage }) => {
 
-        await loginPage.doLogin(row.username1, row.password);
+        await loginPage.doLogin(row.username, row.password);
 
         expect (await loginPage.loginErrormessageDisplayed()).toBeTruthy
 

@@ -26,7 +26,6 @@ test('test fogotPassword page test', async({page})=>{
 
 
 
-
 test('verifying the user login in login page test', async({page})=>{
     loginpage=new LoginPage(page);
 

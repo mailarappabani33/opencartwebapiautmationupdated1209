@@ -38,9 +38,9 @@ async isforgettenPassworLink(){
     
 }
 
-async doLogin(USERNAME1: string, password: string){
-console.log(`user cres: ${USERNAME1} - ${password}`);
-await this.emailId.fill(USERNAME1);
+async doLogin(USERNAME: string, password: string){
+console.log(`user cres: ${USERNAME} - ${password}`);
+await this.emailId.fill(USERNAME);
 await this.password.fill(password);
 await this.loginBtn.click();
 }

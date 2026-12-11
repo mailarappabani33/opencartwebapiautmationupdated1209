@@ -16,7 +16,7 @@ const ENV = process.env.ENV || 'qa';
 
 dotenv.config({
     path: `config/.env.${ENV}`,
-    override: true,
+    override: false,
 });
 
 
